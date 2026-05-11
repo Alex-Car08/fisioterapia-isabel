@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fisioterapia Isabel Ramírez</title>
+
+  <!-- RESPONSIVE -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ESTILOS -->
+  <link rel="stylesheet" href="estilo.css">
+
+  <!-- FUENTE -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>Isabel Ramírez</h1>
+    <span>Fisioterapeuta clínica y deportiva</span>
+  </div>
+
+  <nav>
+    <button onclick="mostrarSeccion('inicio')">Inicio</button>
+    <button onclick="mostrarSeccion('servicios')">Servicios</button>
+    <button onclick="mostrarSeccion('contacto')">Contacto</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="inicio" class="seccion activa hero">
+    <div class="overlay">
+      <h2 class="fade-in">"Una vida con dolor no es vida"</h2>
+      <p class="fade-in delay">Recupera tu bienestar con atención profesional</p>
+
+      <a href="#" onclick="mostrarSeccion('contacto')" class="cta">
+        Agendar cita
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="seccion">
+    <h2 class="titulo">Servicios</h2>
+
+    <div class="acordeon">
+
+      <div class="item">
+        <div class="titulo-item">Masaje relajante</div>
+        <div class="contenido">
+          Reduce el estrés, mejora la circulación y promueve la relajación general del cuerpo.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Masaje descontracturante</div>
+        <div class="contenido">
+          Alivia contracturas musculares y tensiones acumuladas por malas posturas o esfuerzo físico.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Descarga muscular</div>
+        <div class="contenido">
+          Ideal para deportistas, ayuda a reducir fatiga muscular y prevenir lesiones.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Drenaje linfático</div>
+        <div class="contenido">
+          Estimula el sistema linfático, reduce inflamación y mejora la eliminación de toxinas.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Liberación miofascial</div>
+        <div class="contenido">
+          Técnica para eliminar restricciones en los tejidos y mejorar la movilidad.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Ejercicio terapéutico</div>
+        <div class="contenido">
+          Rutinas personalizadas para recuperar movilidad, fuerza y funcionalidad.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Readaptación deportiva</div>
+        <div class="contenido">
+          Proceso para volver al deporte tras una lesión de forma segura y progresiva.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Vendaje funcional (kinesiotape)</div>
+        <div class="contenido">
+          Soporte muscular sin limitar el movimiento, ayuda en recuperación y prevención.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Terapia manual</div>
+        <div class="contenido">
+          Técnicas con las manos para mejorar movilidad, reducir dolor y tratar lesiones.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Estimulación temprana</div>
+        <div class="contenido">
+          Favorece el desarrollo motor y cognitivo en bebés y niños pequeños.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Tratamiento de lesiones</div>
+        <div class="contenido">
+          Atención especializada en lesiones deportivas, traumatológicas y neurológicas.
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="titulo-item">Fisioterapia especializada</div>
+        <div class="contenido">
+          Atención geriátrica, pediátrica, deportiva y neurológica adaptada a cada paciente.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion contacto">
+    <h2 class="titulo">Contacto</h2>
+
+    <div class="contact-box">
+      <p>📅 Atención con previa cita</p>
+      <p>🚗 Servicio a domicilio</p>
+      <p>⭐ Cuento con referencias</p>
+
+      <!-- WHATSAPP -->
+      <a href="https://wa.me/522211082681" class="boton">
+        Contactar por WhatsApp
+      </a>
+
+      <!-- REDES -->
+      <div class="redes-botones">
+        <a href="https://instagram.com/ft.isabelramirez" target="_blank" class="btn insta">
+          Instagram
+        </a>
+
+        <a href="https://facebook.com/Isabel Ramírez" target="_blank" class="btn face">
+          Facebook
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
